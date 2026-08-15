@@ -1,0 +1,6 @@
+langgraph>=0.0.66
+langchain>=0.2.6
+langchain-groq>=0.1.5
+pydantic>=2.7.4
+faker>=25.8.0
+python-dotenv>=1.0.1

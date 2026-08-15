@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "INV-65910",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Sullivan-Murray\n37653 Berry Run Suite 154, New Jo, ME 16643\n\nTo: Wood, Hardin and Holland\n214 Weiss Radial, Bernardport, AS 66134\n\nInvoice No: INV-65910\nDate: 2026-01-16\n--------------------------------------------------\nItems:\n- 4x Re-contextualized intermediate array @ $74.15 = $296.60\n--------------------------------------------------\nSubtotal: $296.60\nTax (10.0%): $29.66\nTOTAL: $326.26\n",
+    "ground_truth": {
+      "invoice_number": "INV-65910",
+      "date": "2026-01-16",
+      "vendor_name": "Sullivan-Murray",
+      "vendor_address": "37653 Berry Run Suite 154, New Jo, ME 16643",
+      "customer_name": "Wood, Hardin and Holland",
+      "customer_address": "214 Weiss Radial, Bernardport, AS 66134",
+      "line_items": [
+        {
+          "description": "Re-contextualized intermediate array",
+          "quantity": 4,
+          "unit_price": 74.15,
+          "amount": 296.6
+        }
+      ],
+      "subtotal": 296.6,
+      "tax_amount": 29.66,
+      "total_amount": 326.26
+    }
+  },
+  {
+    "id": "INV-38858",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Miller-Howard\nUnit 4787 Box 6859, DPO AA 63603\n\nTo: Garcia, Peterson and Mendoza\n5439 Lisa Light Apt. 078, Sherryville, MI 45178\n\nInvoice No: INV-38858\nDate: 2026-06-25\n--------------------------------------------------\nItems:\n- 2x Ergonomic system-worthy success @ $342.54 = $685.08\n- 6x Team-oriented system-worthy parallelism @ $127.84 = $767.04\n- 10x Innovative asymmetric customer loyalty @ $209.23 = $2092.30\n- 3x Face-to-face transitional software @ $52.16 = $156.48\n- 9x Visionary 24/7 challenge @ $487.70 = $4389.30\n--------------------------------------------------\nSubtotal: $8090.20\nTax (0.0%): $0.00\nTOTAL: $8090.20\n",
+    "ground_truth": {
+      "invoice_number": "INV-38858",
+      "date": "2026-06-25",
+      "vendor_name": "Miller-Howard",
+      "vendor_address": "Unit 4787 Box 6859, DPO AA 63603",
+      "customer_name": "Garcia, Peterson and Mendoza",
+      "customer_address": "5439 Lisa Light Apt. 078, Sherryville, MI 45178",
+      "line_items": [
+        {
+          "description": "Ergonomic system-worthy success",
+          "quantity": 2,
+          "unit_price": 342.54,
+          "amount": 685.08
+        },
+        {
+          "description": "Team-oriented system-worthy parallelism",
+          "quantity": 6,
+          "unit_price": 127.84,
+          "amount": 767.04
+        },
+        {
+          "description": "Innovative asymmetric customer loyalty",
+          "quantity": 10,
+          "unit_price": 209.23,
+          "amount": 2092.3
+        },
+        {
+          "description": "Face-to-face transitional software",
+          "quantity": 3,
+          "unit_price": 52.16,
+          "amount": 156.48
+        },
+        {
+          "description": "Visionary 24/7 challenge",
+          "quantity": 9,
+          "unit_price": 487.7,
+          "amount": 4389.3
+        }
+      ],
+      "subtotal": 8090.2,
+      "tax_amount": 0.0,
+      "total_amount": 8090.2
+    }
+  },
+  {
+    "id": "INV-64366",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Macias, Ballard and Jordan\n177 Timothy Loaf, Velasquezmouth, IA 89650\n\nTo: Hawkins Inc\n292 Simon Stravenue, Hensleyburgh, GA 92631\n\nInvoice No: INV-64366\nDate: 2026-02-16\n--------------------------------------------------\nItems:\n- 8x Right-sized incremental frame @ $305.12 = $2440.96\n- 8x Open-architected explicit secured line @ $399.22 = $3193.76\n- 2x Fully-configurable real-time attitude @ $408.85 = $817.70\n--------------------------------------------------\nSubtotal: $6452.42\nTax (0.0%): $0.00\nTOTAL: $6452.42\n",
+    "ground_truth": {
+      "invoice_number": "INV-64366",
+      "date": "2026-02-16",
+      "vendor_name": "Macias, Ballard and Jordan",
+      "vendor_address": "177 Timothy Loaf, Velasquezmouth, IA 89650",
+      "customer_name": "Hawkins Inc",
+      "customer_address": "292 Simon Stravenue, Hensleyburgh, GA 92631",
+      "line_items": [
+        {
+          "description": "Right-sized incremental frame",
+          "quantity": 8,
+          "unit_price": 305.12,
+          "amount": 2440.96
+        },
+        {
+          "description": "Open-architected explicit secured line",
+          "quantity": 8,
+          "unit_price": 399.22,
+          "amount": 3193.76
+        },
+        {
+          "description": "Fully-configurable real-time attitude",
+          "quantity": 2,
+          "unit_price": 408.85,
+          "amount": 817.7
+        }
+      ],
+      "subtotal": 6452.42,
+      "tax_amount": 0.0,
+      "total_amount": 6452.42
+    }
+  },
+  {
+    "id": "INV-68314",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Garza, Edwards and Mcpherson\n19656 William Meadow, South Susanside, AK 28836\n\nTo: Roberson, Johnson and Carpenter\n52367 Adams Ville Apt. 342, Jamesshire, IA 40376\n\nInvoice No: INV-68314\nDate: 2026-04-22\n--------------------------------------------------\nItems:\n- 7x Managed executive adapter @ $407.87 = $2855.09\n- 8x Multi-lateral full-range strategy @ $65.53 = $524.24\n- 7x Operative zero-defect ability @ $410.60 = $2874.20\n- 3x Enterprise-wide intangible functionalities @ $94.93 = $284.79\n- 8x Diverse hybrid firmware @ $108.04 = $864.32\n--------------------------------------------------\nSubtotal: $7402.64\nTax (0.0%): $0.00\nTOTAL: $7402.64\n",
+    "ground_truth": {
+      "invoice_number": "INV-68314",
+      "date": "2026-04-22",
+      "vendor_name": "Garza, Edwards and Mcpherson",
+      "vendor_address": "19656 William Meadow, South Susanside, AK 28836",
+      "customer_name": "Roberson, Johnson and Carpenter",
+      "customer_address": "52367 Adams Ville Apt. 342, Jamesshire, IA 40376",
+      "line_items": [
+        {
+          "description": "Managed executive adapter",
+          "quantity": 7,
+          "unit_price": 407.87,
+          "amount": 2855.09
+        },
+        {
+          "description": "Multi-lateral full-range strategy",
+          "quantity": 8,
+          "unit_price": 65.53,
+          "amount": 524.24
+        },
+        {
+          "description": "Operative zero-defect ability",
+          "quantity": 7,
+          "unit_price": 410.6,
+          "amount": 2874.2
+        },
+        {
+          "description": "Enterprise-wide intangible functionalities",
+          "quantity": 3,
+          "unit_price": 94.93,
+          "amount": 284.79
+        },
+        {
+          "description": "Diverse hybrid firmware",
+          "quantity": 8,
+          "unit_price": 108.04,
+          "amount": 864.32
+        }
+      ],
+      "subtotal": 7402.64,
+      "tax_amount": 0.0,
+      "total_amount": 7402.64
+    }
+  },
+  {
+    "id": "INV-18922",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Hart-Williams\n45827 Sweeney Grove Apt. 493, Hebertland, PW 69377\n\nTo: Dixon, Paul and Reyes\nPSC 0313, Box 5167, APO AA 13218\n\nInvoice No: INV-18922\nDate: 2026-07-10\n--------------------------------------------------\nItems:\n- 8x Programmable zero tolerance definition @ $52.69 = $421.52\n- 1x Distributed mission-critical model @ $273.24 = $273.24\n- 7x Up-sized mission-critical hardware @ $71.00 = $497.00\n- 8x Multi-tiered modular moderator @ $86.15 = $689.20\n--------------------------------------------------\nSubtotal: $1880.96\nTax (5.0%): $94.05\nTOTAL: $1975.01\n",
+    "ground_truth": {
+      "invoice_number": "INV-18922",
+      "date": "2026-07-10",
+      "vendor_name": "Hart-Williams",
+      "vendor_address": "45827 Sweeney Grove Apt. 493, Hebertland, PW 69377",
+      "customer_name": "Dixon, Paul and Reyes",
+      "customer_address": "PSC 0313, Box 5167, APO AA 13218",
+      "line_items": [
+        {
+          "description": "Programmable zero tolerance definition",
+          "quantity": 8,
+          "unit_price": 52.69,
+          "amount": 421.52
+        },
+        {
+          "description": "Distributed mission-critical model",
+          "quantity": 1,
+          "unit_price": 273.24,
+          "amount": 273.24
+        },
+        {
+          "description": "Up-sized mission-critical hardware",
+          "quantity": 7,
+          "unit_price": 71.0,
+          "amount": 497.0
+        },
+        {
+          "description": "Multi-tiered modular moderator",
+          "quantity": 8,
+          "unit_price": 86.15,
+          "amount": 689.2
+        }
+      ],
+      "subtotal": 1880.96,
+      "tax_amount": 94.05,
+      "total_amount": 1975.01
+    }
+  },
+  {
+    "id": "INV-63751",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Hernandez and Sons\n030 Carlos Meadow, West Sherylview, AR 57646\n\nTo: Wolfe-Crosby\n2805 Katherine Pass, Lewisbury, AL 16925\n\nInvoice No: INV-63751\nDate: 2026-03-01\n--------------------------------------------------\nItems:\n- 8x Reverse-engineered uniform open system @ $299.63 = $2397.04\n- 5x Advanced tertiary focus group @ $499.26 = $2496.30\n- 7x Managed global benchmark @ $29.07 = $203.49\n- 4x Operative multimedia application @ $227.64 = $910.56\n--------------------------------------------------\nSubtotal: $6007.39\nTax (10.0%): $600.74\nTOTAL: $6608.13\n",
+    "ground_truth": {
+      "invoice_number": "INV-63751",
+      "date": "2026-03-01",
+      "vendor_name": "Hernandez and Sons",
+      "vendor_address": "030 Carlos Meadow, West Sherylview, AR 57646",
+      "customer_name": "Wolfe-Crosby",
+      "customer_address": "2805 Katherine Pass, Lewisbury, AL 16925",
+      "line_items": [
+        {
+          "description": "Reverse-engineered uniform open system",
+          "quantity": 8,
+          "unit_price": 299.63,
+          "amount": 2397.04
+        },
+        {
+          "description": "Advanced tertiary focus group",
+          "quantity": 5,
+          "unit_price": 499.26,
+          "amount": 2496.3
+        },
+        {
+          "description": "Managed global benchmark",
+          "quantity": 7,
+          "unit_price": 29.07,
+          "amount": 203.49
+        },
+        {
+          "description": "Operative multimedia application",
+          "quantity": 4,
+          "unit_price": 227.64,
+          "amount": 910.56
+        }
+      ],
+      "subtotal": 6007.39,
+      "tax_amount": 600.74,
+      "total_amount": 6608.13
+    }
+  },
+  {
+    "id": "INV-60789",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Neal-Lynn\n18451 Compton Pine, Thomasport, NY 05019\n\nTo: Martin, Brown and Wheeler\n3035 William Rest, Simpsonstad, FL 99491\n\nInvoice No: INV-60789\nDate: 2026-06-21\n--------------------------------------------------\nItems:\n- 6x Multi-layered stable process improvement @ $462.27 = $2773.62\n- 3x Assimilated fault-tolerant archive @ $433.16 = $1299.48\n--------------------------------------------------\nSubtotal: $4073.10\nTax (10.0%): $407.31\nTOTAL: $4480.41\n",
+    "ground_truth": {
+      "invoice_number": "INV-60789",
+      "date": "2026-06-21",
+      "vendor_name": "Neal-Lynn",
+      "vendor_address": "18451 Compton Pine, Thomasport, NY 05019",
+      "customer_name": "Martin, Brown and Wheeler",
+      "customer_address": "3035 William Rest, Simpsonstad, FL 99491",
+      "line_items": [
+        {
+          "description": "Multi-layered stable process improvement",
+          "quantity": 6,
+          "unit_price": 462.27,
+          "amount": 2773.62
+        },
+        {
+          "description": "Assimilated fault-tolerant archive",
+          "quantity": 3,
+          "unit_price": 433.16,
+          "amount": 1299.48
+        }
+      ],
+      "subtotal": 4073.1,
+      "tax_amount": 407.31,
+      "total_amount": 4480.41
+    }
+  },
+  {
+    "id": "INV-67052",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Young-Baker\nPSC 5456, Box 7829, APO AP 89590\n\nTo: Thomas-Ramos\n060 Matthew Valley, East Jason, IA 85542\n\nInvoice No: INV-67052\nDate: 2026-04-30\n--------------------------------------------------\nItems:\n- 5x Sharable systematic superstructure @ $493.27 = $2466.35\n- 6x Grass-roots directional implementation @ $110.39 = $662.34\n--------------------------------------------------\nSubtotal: $3128.69\nTax (8.0%): $250.30\nTOTAL: $3378.99\n",
+    "ground_truth": {
+      "invoice_number": "INV-67052",
+      "date": "2026-04-30",
+      "vendor_name": "Young-Baker",
+      "vendor_address": "PSC 5456, Box 7829, APO AP 89590",
+      "customer_name": "Thomas-Ramos",
+      "customer_address": "060 Matthew Valley, East Jason, IA 85542",
+      "line_items": [
+        {
+          "description": "Sharable systematic superstructure",
+          "quantity": 5,
+          "unit_price": 493.27,
+          "amount": 2466.35
+        },
+        {
+          "description": "Grass-roots directional implementation",
+          "quantity": 6,
+          "unit_price": 110.39,
+          "amount": 662.34
+        }
+      ],
+      "subtotal": 3128.69,
+      "tax_amount": 250.3,
+      "total_amount": 3378.99
+    }
+  },
+  {
+    "id": "INV-15140",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Espinoza-Fry\n6862 Michael Burg, Port Josephmouth, UT 03573\n\nTo: Freeman-Robinson\n72801 Martinez Underpass Suite 979, Port Darlenechester, KY 09950\n\nInvoice No: INV-15140\nDate: 2026-02-28\n--------------------------------------------------\nItems:\n- 7x Fundamental client-driven array @ $260.86 = $1826.02\n- 9x Exclusive executive superstructure @ $15.58 = $140.22\n- 2x Programmable grid-enabled open architecture @ $314.71 = $629.42\n- 1x Implemented client-driven projection @ $404.51 = $404.51\n- 8x Customizable bandwidth-monitored open system @ $343.83 = $2750.64\n--------------------------------------------------\nSubtotal: $5750.81\nTax (8.0%): $460.06\nTOTAL: $6210.87\n",
+    "ground_truth": {
+      "invoice_number": "INV-15140",
+      "date": "2026-02-28",
+      "vendor_name": "Espinoza-Fry",
+      "vendor_address": "6862 Michael Burg, Port Josephmouth, UT 03573",
+      "customer_name": "Freeman-Robinson",
+      "customer_address": "72801 Martinez Underpass Suite 979, Port Darlenechester, KY 09950",
+      "line_items": [
+        {
+          "description": "Fundamental client-driven array",
+          "quantity": 7,
+          "unit_price": 260.86,
+          "amount": 1826.02
+        },
+        {
+          "description": "Exclusive executive superstructure",
+          "quantity": 9,
+          "unit_price": 15.58,
+          "amount": 140.22
+        },
+        {
+          "description": "Programmable grid-enabled open architecture",
+          "quantity": 2,
+          "unit_price": 314.71,
+          "amount": 629.42
+        },
+        {
+          "description": "Implemented client-driven projection",
+          "quantity": 1,
+          "unit_price": 404.51,
+          "amount": 404.51
+        },
+        {
+          "description": "Customizable bandwidth-monitored open system",
+          "quantity": 8,
+          "unit_price": 343.83,
+          "amount": 2750.64
+        }
+      ],
+      "subtotal": 5750.81,
+      "tax_amount": 460.06,
+      "total_amount": 6210.87
+    }
+  },
+  {
+    "id": "INV-70530",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Parks, Pace and Flores\n79263 Jenkins Islands Apt. 422, Salinaschester, IL 68092\n\nTo: Davis Group\n086 Nicole Forest, North Karenborough, HI 34569\n\nInvoice No: INV-70530\nDate: 2026-08-08\n--------------------------------------------------\nItems:\n- 7x Organic impactful projection @ $345.48 = $2418.36\n- 2x Stand-alone bi-directional info-mediaries @ $99.32 = $198.64\n- 4x Realigned multi-state encryption @ $35.70 = $142.80\n--------------------------------------------------\nSubtotal: $2759.80\nTax (5.0%): $137.99\nTOTAL: $2897.79\n",
+    "ground_truth": {
+      "invoice_number": "INV-70530",
+      "date": "2026-08-08",
+      "vendor_name": "Parks, Pace and Flores",
+      "vendor_address": "79263 Jenkins Islands Apt. 422, Salinaschester, IL 68092",
+      "customer_name": "Davis Group",
+      "customer_address": "086 Nicole Forest, North Karenborough, HI 34569",
+      "line_items": [
+        {
+          "description": "Organic impactful projection",
+          "quantity": 7,
+          "unit_price": 345.48,
+          "amount": 2418.36
+        },
+        {
+          "description": "Stand-alone bi-directional info-mediaries",
+          "quantity": 2,
+          "unit_price": 99.32,
+          "amount": 198.64
+        },
+        {
+          "description": "Realigned multi-state encryption",
+          "quantity": 4,
+          "unit_price": 35.7,
+          "amount": 142.8
+        }
+      ],
+      "subtotal": 2759.8,
+      "tax_amount": 137.99,
+      "total_amount": 2897.79
+    }
+  },
+  {
+    "id": "INV-29493",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Miranda Ltd\n37294 Padilla Square, North Danielle, MP 28450\n\nTo: Rasmussen-Murphy\n95875 Jackson Union, Lindseyland, OK 64142\n\nInvoice No: INV-29493\nDate: 2026-07-14\n--------------------------------------------------\nItems:\n- 10x Reactive well-modulated task-force @ $53.65 = $536.50\n- 6x Automated well-modulated matrices @ $311.44 = $1868.64\n- 10x Versatile 4thgeneration definition @ $428.57 = $4285.70\n--------------------------------------------------\nSubtotal: $6690.84\nTax (5.0%): $334.54\nTOTAL: $7025.38\n",
+    "ground_truth": {
+      "invoice_number": "INV-29493",
+      "date": "2026-07-14",
+      "vendor_name": "Miranda Ltd",
+      "vendor_address": "37294 Padilla Square, North Danielle, MP 28450",
+      "customer_name": "Rasmussen-Murphy",
+      "customer_address": "95875 Jackson Union, Lindseyland, OK 64142",
+      "line_items": [
+        {
+          "description": "Reactive well-modulated task-force",
+          "quantity": 10,
+          "unit_price": 53.65,
+          "amount": 536.5
+        },
+        {
+          "description": "Automated well-modulated matrices",
+          "quantity": 6,
+          "unit_price": 311.44,
+          "amount": 1868.64
+        },
+        {
+          "description": "Versatile 4thgeneration definition",
+          "quantity": 10,
+          "unit_price": 428.57,
+          "amount": 4285.7
+        }
+      ],
+      "subtotal": 6690.84,
+      "tax_amount": 334.54,
+      "total_amount": 7025.38
+    }
+  },
+  {
+    "id": "INV-22955",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Armstrong LLC\n7905 Palmer Lake, Davidberg, ND 07739\n\nTo: Martin PLC\n7736 Elliott Isle, Jeffreyport, NE 00985\n\nInvoice No: INV-22955\nDate: 2026-01-09\n--------------------------------------------------\nItems:\n- 7x Team-oriented radical moderator @ $342.10 = $2394.70\n- 2x Up-sized clear-thinking protocol @ $256.15 = $512.30\n- 1x Reduced content-based service-desk @ $245.45 = $245.45\n- 8x Cross-group contextually-based policy @ $442.22 = $3537.76\n--------------------------------------------------\nSubtotal: $6690.21\nTax (5.0%): $334.51\nTOTAL: $7024.72\n",
+    "ground_truth": {
+      "invoice_number": "INV-22955",
+      "date": "2026-01-09",
+      "vendor_name": "Armstrong LLC",
+      "vendor_address": "7905 Palmer Lake, Davidberg, ND 07739",
+      "customer_name": "Martin PLC",
+      "customer_address": "7736 Elliott Isle, Jeffreyport, NE 00985",
+      "line_items": [
+        {
+          "description": "Team-oriented radical moderator",
+          "quantity": 7,
+          "unit_price": 342.1,
+          "amount": 2394.7
+        },
+        {
+          "description": "Up-sized clear-thinking protocol",
+          "quantity": 2,
+          "unit_price": 256.15,
+          "amount": 512.3
+        },
+        {
+          "description": "Reduced content-based service-desk",
+          "quantity": 1,
+          "unit_price": 245.45,
+          "amount": 245.45
+        },
+        {
+          "description": "Cross-group contextually-based policy",
+          "quantity": 8,
+          "unit_price": 442.22,
+          "amount": 3537.76
+        }
+      ],
+      "subtotal": 6690.21,
+      "tax_amount": 334.51,
+      "total_amount": 7024.72
+    }
+  },
+  {
+    "id": "INV-46009",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: King, Silva and Wood\n981 Vance Prairie, West Samantha, TN 16883\n\nTo: Wilson, Mathews and Chambers\n194 Laura Station Apt. 086, Jennamouth, TX 45693\n\nInvoice No: INV-46009\nDate: 2026-01-02\n--------------------------------------------------\nItems:\n- 9x Automated scalable model @ $56.09 = $504.81\n- 3x Business-focused optimal moderator @ $207.82 = $623.46\n- 7x Persevering coherent knowledge user @ $79.04 = $553.28\n- 10x Optional client-server capacity @ $354.26 = $3542.60\n--------------------------------------------------\nSubtotal: $5224.15\nTax (0.0%): $0.00\nTOTAL: $5224.15\n",
+    "ground_truth": {
+      "invoice_number": "INV-46009",
+      "date": "2026-01-02",
+      "vendor_name": "King, Silva and Wood",
+      "vendor_address": "981 Vance Prairie, West Samantha, TN 16883",
+      "customer_name": "Wilson, Mathews and Chambers",
+      "customer_address": "194 Laura Station Apt. 086, Jennamouth, TX 45693",
+      "line_items": [
+        {
+          "description": "Automated scalable model",
+          "quantity": 9,
+          "unit_price": 56.09,
+          "amount": 504.81
+        },
+        {
+          "description": "Business-focused optimal moderator",
+          "quantity": 3,
+          "unit_price": 207.82,
+          "amount": 623.46
+        },
+        {
+          "description": "Persevering coherent knowledge user",
+          "quantity": 7,
+          "unit_price": 79.04,
+          "amount": 553.28
+        },
+        {
+          "description": "Optional client-server capacity",
+          "quantity": 10,
+          "unit_price": 354.26,
+          "amount": 3542.6
+        }
+      ],
+      "subtotal": 5224.15,
+      "tax_amount": 0.0,
+      "total_amount": 5224.15
+    }
+  },
+  {
+    "id": "INV-20248",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Kelly Inc\n83428 Stephenson Trafficway Apt. 407, Roseview, SC 81176\n\nTo: Lopez-Lewis\nPSC 7391, Box 8260, APO AP 49233\n\nInvoice No: INV-20248\nDate: 2026-05-01\n--------------------------------------------------\nItems:\n- 10x Grass-roots uniform process improvement @ $471.68 = $4716.80\n--------------------------------------------------\nSubtotal: $4716.80\nTax (0.0%): $0.00\nTOTAL: $4716.80\n",
+    "ground_truth": {
+      "invoice_number": "INV-20248",
+      "date": "2026-05-01",
+      "vendor_name": "Kelly Inc",
+      "vendor_address": "83428 Stephenson Trafficway Apt. 407, Roseview, SC 81176",
+      "customer_name": "Lopez-Lewis",
+      "customer_address": "PSC 7391, Box 8260, APO AP 49233",
+      "line_items": [
+        {
+          "description": "Grass-roots uniform process improvement",
+          "quantity": 10,
+          "unit_price": 471.68,
+          "amount": 4716.8
+        }
+      ],
+      "subtotal": 4716.8,
+      "tax_amount": 0.0,
+      "total_amount": 4716.8
+    }
+  },
+  {
+    "id": "INV-85357",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Foster Group\n723 Mariah Canyon Apt. 564, East Emma, IA 36891\n\nTo: Gomez-Stewart\n15854 Ronald Well Suite 660, Jenniferton, GA 62871\n\nInvoice No: INV-85357\nDate: 2026-01-11\n--------------------------------------------------\nItems:\n- 8x Object-based static open architecture @ $442.34 = $3538.72\n- 7x Function-based well-modulated customer loyalty @ $116.84 = $817.88\n- 5x Advanced cohesive process improvement @ $253.97 = $1269.85\n--------------------------------------------------\nSubtotal: $5626.45\nTax (0.0%): $0.00\nTOTAL: $5626.45\n",
+    "ground_truth": {
+      "invoice_number": "INV-85357",
+      "date": "2026-01-11",
+      "vendor_name": "Foster Group",
+      "vendor_address": "723 Mariah Canyon Apt. 564, East Emma, IA 36891",
+      "customer_name": "Gomez-Stewart",
+      "customer_address": "15854 Ronald Well Suite 660, Jenniferton, GA 62871",
+      "line_items": [
+        {
+          "description": "Object-based static open architecture",
+          "quantity": 8,
+          "unit_price": 442.34,
+          "amount": 3538.72
+        },
+        {
+          "description": "Function-based well-modulated customer loyalty",
+          "quantity": 7,
+          "unit_price": 116.84,
+          "amount": 817.88
+        },
+        {
+          "description": "Advanced cohesive process improvement",
+          "quantity": 5,
+          "unit_price": 253.97,
+          "amount": 1269.85
+        }
+      ],
+      "subtotal": 5626.45,
+      "tax_amount": 0.0,
+      "total_amount": 5626.45
+    }
+  },
+  {
+    "id": "INV-20507",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Smith Ltd\n026 Jimenez Coves, Danielsfort, WA 93996\n\nTo: Watson-Perry\n313 Wright Island, South Shannonview, WY 52141\n\nInvoice No: INV-20507\nDate: 2026-07-02\n--------------------------------------------------\nItems:\n- 5x Total disintermediate utilization @ $21.95 = $109.75\n- 2x Re-engineered explicit parallelism @ $207.94 = $415.88\n- 8x Expanded context-sensitive extranet @ $438.49 = $3507.92\n- 3x Networked fresh-thinking standardization @ $262.40 = $787.20\n--------------------------------------------------\nSubtotal: $4820.75\nTax (8.0%): $385.66\nTOTAL: $5206.41\n",
+    "ground_truth": {
+      "invoice_number": "INV-20507",
+      "date": "2026-07-02",
+      "vendor_name": "Smith Ltd",
+      "vendor_address": "026 Jimenez Coves, Danielsfort, WA 93996",
+      "customer_name": "Watson-Perry",
+      "customer_address": "313 Wright Island, South Shannonview, WY 52141",
+      "line_items": [
+        {
+          "description": "Total disintermediate utilization",
+          "quantity": 5,
+          "unit_price": 21.95,
+          "amount": 109.75
+        },
+        {
+          "description": "Re-engineered explicit parallelism",
+          "quantity": 2,
+          "unit_price": 207.94,
+          "amount": 415.88
+        },
+        {
+          "description": "Expanded context-sensitive extranet",
+          "quantity": 8,
+          "unit_price": 438.49,
+          "amount": 3507.92
+        },
+        {
+          "description": "Networked fresh-thinking standardization",
+          "quantity": 3,
+          "unit_price": 262.4,
+          "amount": 787.2
+        }
+      ],
+      "subtotal": 4820.75,
+      "tax_amount": 385.66,
+      "total_amount": 5206.41
+    }
+  },
+  {
+    "id": "INV-55254",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Rosales, Ray and Mccoy\n79930 Garcia Isle, Shawburgh, ME 08704\n\nTo: Guerrero Inc\n8152 Chloe Trail, Tamarafort, MH 07862\n\nInvoice No: INV-55254\nDate: 2026-02-04\n--------------------------------------------------\nItems:\n- 7x Digitized context-sensitive protocol @ $109.00 = $763.00\n- 2x Mandatory heuristic protocol @ $114.14 = $228.28\n--------------------------------------------------\nSubtotal: $991.28\nTax (0.0%): $0.00\nTOTAL: $991.28\n",
+    "ground_truth": {
+      "invoice_number": "INV-55254",
+      "date": "2026-02-04",
+      "vendor_name": "Rosales, Ray and Mccoy",
+      "vendor_address": "79930 Garcia Isle, Shawburgh, ME 08704",
+      "customer_name": "Guerrero Inc",
+      "customer_address": "8152 Chloe Trail, Tamarafort, MH 07862",
+      "line_items": [
+        {
+          "description": "Digitized context-sensitive protocol",
+          "quantity": 7,
+          "unit_price": 109.0,
+          "amount": 763.0
+        },
+        {
+          "description": "Mandatory heuristic protocol",
+          "quantity": 2,
+          "unit_price": 114.14,
+          "amount": 228.28
+        }
+      ],
+      "subtotal": 991.28,
+      "tax_amount": 0.0,
+      "total_amount": 991.28
+    }
+  },
+  {
+    "id": "INV-88213",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Morris, Johnson and Baker\n31858 Brown Square, Lake Angelaberg, MN 98925\n\nTo: Wilson-Gonzalez\n302 Julie Parkway, New Adam, HI 68052\n\nInvoice No: INV-88213\nDate: 2026-03-04\n--------------------------------------------------\nItems:\n- 9x Object-based didactic pricing structure @ $78.86 = $709.74\n--------------------------------------------------\nSubtotal: $709.74\nTax (5.0%): $35.49\nTOTAL: $745.23\n",
+    "ground_truth": {
+      "invoice_number": "INV-88213",
+      "date": "2026-03-04",
+      "vendor_name": "Morris, Johnson and Baker",
+      "vendor_address": "31858 Brown Square, Lake Angelaberg, MN 98925",
+      "customer_name": "Wilson-Gonzalez",
+      "customer_address": "302 Julie Parkway, New Adam, HI 68052",
+      "line_items": [
+        {
+          "description": "Object-based didactic pricing structure",
+          "quantity": 9,
+          "unit_price": 78.86,
+          "amount": 709.74
+        }
+      ],
+      "subtotal": 709.74,
+      "tax_amount": 35.49,
+      "total_amount": 745.23
+    }
+  },
+  {
+    "id": "INV-67673",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Welch, Strong and Rowe\n39580 Matthew Mountains Apt. 816, East Adamfurt, MN 89966\n\nTo: Thomas Group\n5363 Cohen Trail Apt. 347, Kellyshire, AK 22415\n\nInvoice No: INV-67673\nDate: 2026-03-25\n--------------------------------------------------\nItems:\n- 8x Reactive needs-based extranet @ $151.67 = $1213.36\n- 9x Switchable grid-enabled moderator @ $161.15 = $1450.35\n--------------------------------------------------\nSubtotal: $2663.71\nTax (10.0%): $266.37\nTOTAL: $2930.08\n",
+    "ground_truth": {
+      "invoice_number": "INV-67673",
+      "date": "2026-03-25",
+      "vendor_name": "Welch, Strong and Rowe",
+      "vendor_address": "39580 Matthew Mountains Apt. 816, East Adamfurt, MN 89966",
+      "customer_name": "Thomas Group",
+      "customer_address": "5363 Cohen Trail Apt. 347, Kellyshire, AK 22415",
+      "line_items": [
+        {
+          "description": "Reactive needs-based extranet",
+          "quantity": 8,
+          "unit_price": 151.67,
+          "amount": 1213.36
+        },
+        {
+          "description": "Switchable grid-enabled moderator",
+          "quantity": 9,
+          "unit_price": 161.15,
+          "amount": 1450.35
+        }
+      ],
+      "subtotal": 2663.71,
+      "tax_amount": 266.37,
+      "total_amount": 2930.08
+    }
+  },
+  {
+    "id": "INV-11258",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Walker-Pearson\n207 Jim Green, South Meganland, MH 79148\n\nTo: Gray-Chambers\n853 Brandon Islands, West Davidshire, PA 93316\n\nInvoice No: INV-11258\nDate: 2026-04-27\n--------------------------------------------------\nItems:\n- 7x Ameliorated maximized array @ $230.01 = $1610.07\n- 2x Stand-alone analyzing installation @ $196.16 = $392.32\n- 1x Operative client-driven infrastructure @ $395.44 = $395.44\n--------------------------------------------------\nSubtotal: $2397.83\nTax (10.0%): $239.78\nTOTAL: $2637.61\n",
+    "ground_truth": {
+      "invoice_number": "INV-11258",
+      "date": "2026-04-27",
+      "vendor_name": "Walker-Pearson",
+      "vendor_address": "207 Jim Green, South Meganland, MH 79148",
+      "customer_name": "Gray-Chambers",
+      "customer_address": "853 Brandon Islands, West Davidshire, PA 93316",
+      "line_items": [
+        {
+          "description": "Ameliorated maximized array",
+          "quantity": 7,
+          "unit_price": 230.01,
+          "amount": 1610.07
+        },
+        {
+          "description": "Stand-alone analyzing installation",
+          "quantity": 2,
+          "unit_price": 196.16,
+          "amount": 392.32
+        },
+        {
+          "description": "Operative client-driven infrastructure",
+          "quantity": 1,
+          "unit_price": 395.44,
+          "amount": 395.44
+        }
+      ],
+      "subtotal": 2397.83,
+      "tax_amount": 239.78,
+      "total_amount": 2637.61
+    }
+  },
+  {
+    "id": "INV-11743",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Jones Group\n14531 Marc Ridges, West Michaelbury, ID 42838\n\nTo: Campos Group\n221 Smith Coves, Howellbury, IA 18400\n\nInvoice No: INV-11743\nDate: 2026-08-07\n--------------------------------------------------\nItems:\n- 3x Down-sized tangible analyzer @ $330.79 = $992.37\n- 2x Persevering bi-directional support @ $152.18 = $304.36\n--------------------------------------------------\nSubtotal: $1296.73\nTax (8.0%): $103.74\nTOTAL: $1400.47\n",
+    "ground_truth": {
+      "invoice_number": "INV-11743",
+      "date": "2026-08-07",
+      "vendor_name": "Jones Group",
+      "vendor_address": "14531 Marc Ridges, West Michaelbury, ID 42838",
+      "customer_name": "Campos Group",
+      "customer_address": "221 Smith Coves, Howellbury, IA 18400",
+      "line_items": [
+        {
+          "description": "Down-sized tangible analyzer",
+          "quantity": 3,
+          "unit_price": 330.79,
+          "amount": 992.37
+        },
+        {
+          "description": "Persevering bi-directional support",
+          "quantity": 2,
+          "unit_price": 152.18,
+          "amount": 304.36
+        }
+      ],
+      "subtotal": 1296.73,
+      "tax_amount": 103.74,
+      "total_amount": 1400.47
+    }
+  },
+  {
+    "id": "INV-29432",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Martinez and Sons\n683 Hannah Loop Suite 438, Millerstad, NC 78723\n\nTo: Roberson, Best and Wright\n4872 Murray Springs Apt. 632, Port Sharonton, OR 80998\n\nInvoice No: INV-29432\nDate: 2026-06-02\n--------------------------------------------------\nItems:\n- 6x Team-oriented local definition @ $20.61 = $123.66\n- 2x Versatile non-volatile utilization @ $102.11 = $204.22\n- 9x Centralized asymmetric artificial intelligence @ $157.95 = $1421.55\n--------------------------------------------------\nSubtotal: $1749.43\nTax (8.0%): $139.95\nTOTAL: $1889.38\n",
+    "ground_truth": {
+      "invoice_number": "INV-29432",
+      "date": "2026-06-02",
+      "vendor_name": "Martinez and Sons",
+      "vendor_address": "683 Hannah Loop Suite 438, Millerstad, NC 78723",
+      "customer_name": "Roberson, Best and Wright",
+      "customer_address": "4872 Murray Springs Apt. 632, Port Sharonton, OR 80998",
+      "line_items": [
+        {
+          "description": "Team-oriented local definition",
+          "quantity": 6,
+          "unit_price": 20.61,
+          "amount": 123.66
+        },
+        {
+          "description": "Versatile non-volatile utilization",
+          "quantity": 2,
+          "unit_price": 102.11,
+          "amount": 204.22
+        },
+        {
+          "description": "Centralized asymmetric artificial intelligence",
+          "quantity": 9,
+          "unit_price": 157.95,
+          "amount": 1421.55
+        }
+      ],
+      "subtotal": 1749.43,
+      "tax_amount": 139.95,
+      "total_amount": 1889.38
+    }
+  },
+  {
+    "id": "INV-63002",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Rangel-Whitehead\n3685 Charles Land Suite 224, North Steven, TX 61452\n\nTo: Mcdonald, Reyes and Tran\n085 Brittany Fork Apt. 784, West Angelaside, DE 23525\n\nInvoice No: INV-63002\nDate: 2026-06-24\n--------------------------------------------------\nItems:\n- 2x Synchronized 3rdgeneration task-force @ $492.14 = $984.28\n--------------------------------------------------\nSubtotal: $984.28\nTax (0.0%): $0.00\nTOTAL: $984.28\n",
+    "ground_truth": {
+      "invoice_number": "INV-63002",
+      "date": "2026-06-24",
+      "vendor_name": "Rangel-Whitehead",
+      "vendor_address": "3685 Charles Land Suite 224, North Steven, TX 61452",
+      "customer_name": "Mcdonald, Reyes and Tran",
+      "customer_address": "085 Brittany Fork Apt. 784, West Angelaside, DE 23525",
+      "line_items": [
+        {
+          "description": "Synchronized 3rdgeneration task-force",
+          "quantity": 2,
+          "unit_price": 492.14,
+          "amount": 984.28
+        }
+      ],
+      "subtotal": 984.28,
+      "tax_amount": 0.0,
+      "total_amount": 984.28
+    }
+  },
+  {
+    "id": "INV-75627",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Martinez, Edwards and Valencia\n2721 Christine Tunnel Suite 863, New Zachary, MO 27719\n\nTo: Fuentes, Davis and Anderson\n810 Deborah Lock Suite 251, Samuelhaven, SC 53615\n\nInvoice No: INV-75627\nDate: 2026-01-05\n--------------------------------------------------\nItems:\n- 9x Decentralized intermediate circuit @ $405.66 = $3650.94\n- 8x Distributed actuating solution @ $312.45 = $2499.60\n--------------------------------------------------\nSubtotal: $6150.54\nTax (8.0%): $492.04\nTOTAL: $6642.58\n",
+    "ground_truth": {
+      "invoice_number": "INV-75627",
+      "date": "2026-01-05",
+      "vendor_name": "Martinez, Edwards and Valencia",
+      "vendor_address": "2721 Christine Tunnel Suite 863, New Zachary, MO 27719",
+      "customer_name": "Fuentes, Davis and Anderson",
+      "customer_address": "810 Deborah Lock Suite 251, Samuelhaven, SC 53615",
+      "line_items": [
+        {
+          "description": "Decentralized intermediate circuit",
+          "quantity": 9,
+          "unit_price": 405.66,
+          "amount": 3650.94
+        },
+        {
+          "description": "Distributed actuating solution",
+          "quantity": 8,
+          "unit_price": 312.45,
+          "amount": 2499.6
+        }
+      ],
+      "subtotal": 6150.54,
+      "tax_amount": 492.04,
+      "total_amount": 6642.58
+    }
+  },
+  {
+    "id": "INV-23664",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Johnson Ltd\n239 Anderson Parkway, Joshuaport, MD 67728\n\nTo: Watson, Williams and Sanchez\n7075 Bryant Glens Suite 981, North Kyle, NV 21160\n\nInvoice No: INV-23664\nDate: 2026-03-18\n--------------------------------------------------\nItems:\n- 7x Inverse exuding focus group @ $383.51 = $2684.57\n- 10x Fundamental object-oriented circuit @ $368.22 = $3682.20\n- 5x Switchable mission-critical task-force @ $138.61 = $693.05\n- 4x Customizable non-volatile matrix @ $176.83 = $707.32\n--------------------------------------------------\nSubtotal: $7767.14\nTax (10.0%): $776.71\nTOTAL: $8543.85\n",
+    "ground_truth": {
+      "invoice_number": "INV-23664",
+      "date": "2026-03-18",
+      "vendor_name": "Johnson Ltd",
+      "vendor_address": "239 Anderson Parkway, Joshuaport, MD 67728",
+      "customer_name": "Watson, Williams and Sanchez",
+      "customer_address": "7075 Bryant Glens Suite 981, North Kyle, NV 21160",
+      "line_items": [
+        {
+          "description": "Inverse exuding focus group",
+          "quantity": 7,
+          "unit_price": 383.51,
+          "amount": 2684.57
+        },
+        {
+          "description": "Fundamental object-oriented circuit",
+          "quantity": 10,
+          "unit_price": 368.22,
+          "amount": 3682.2
+        },
+        {
+          "description": "Switchable mission-critical task-force",
+          "quantity": 5,
+          "unit_price": 138.61,
+          "amount": 693.05
+        },
+        {
+          "description": "Customizable non-volatile matrix",
+          "quantity": 4,
+          "unit_price": 176.83,
+          "amount": 707.32
+        }
+      ],
+      "subtotal": 7767.14,
+      "tax_amount": 776.71,
+      "total_amount": 8543.85
+    }
+  },
+  {
+    "id": "INV-12633",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Oliver-Christensen\n29314 Evan Mount Apt. 587, East Jennifer, MO 19811\n\nTo: Morgan, Haynes and Carroll\n194 Butler Coves Apt. 170, Michaelchester, WI 62433\n\nInvoice No: INV-12633\nDate: 2026-06-23\n--------------------------------------------------\nItems:\n- 7x Diverse coherent orchestration @ $335.16 = $2346.12\n- 7x Switchable reciprocal customer loyalty @ $99.58 = $697.06\n- 9x User-centric directional website @ $41.13 = $370.17\n--------------------------------------------------\nSubtotal: $3413.35\nTax (0.0%): $0.00\nTOTAL: $3413.35\n",
+    "ground_truth": {
+      "invoice_number": "INV-12633",
+      "date": "2026-06-23",
+      "vendor_name": "Oliver-Christensen",
+      "vendor_address": "29314 Evan Mount Apt. 587, East Jennifer, MO 19811",
+      "customer_name": "Morgan, Haynes and Carroll",
+      "customer_address": "194 Butler Coves Apt. 170, Michaelchester, WI 62433",
+      "line_items": [
+        {
+          "description": "Diverse coherent orchestration",
+          "quantity": 7,
+          "unit_price": 335.16,
+          "amount": 2346.12
+        },
+        {
+          "description": "Switchable reciprocal customer loyalty",
+          "quantity": 7,
+          "unit_price": 99.58,
+          "amount": 697.06
+        },
+        {
+          "description": "User-centric directional website",
+          "quantity": 9,
+          "unit_price": 41.13,
+          "amount": 370.17
+        }
+      ],
+      "subtotal": 3413.35,
+      "tax_amount": 0.0,
+      "total_amount": 3413.35
+    }
+  },
+  {
+    "id": "INV-84227",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Torres, Elliott and Villegas\n79188 Elizabeth Throughway Suite 851, New Christophershire, WY 84248\n\nTo: Spencer-Cook\n2042 Hannah Spring Suite 644, Jenniferberg, VT 72162\n\nInvoice No: INV-84227\nDate: 2026-07-19\n--------------------------------------------------\nItems:\n- 6x Seamless full-range benchmark @ $410.38 = $2462.28\n- 1x Versatile fault-tolerant infrastructure @ $137.38 = $137.38\n--------------------------------------------------\nSubtotal: $2599.66\nTax (5.0%): $129.98\nTOTAL: $2729.64\n",
+    "ground_truth": {
+      "invoice_number": "INV-84227",
+      "date": "2026-07-19",
+      "vendor_name": "Torres, Elliott and Villegas",
+      "vendor_address": "79188 Elizabeth Throughway Suite 851, New Christophershire, WY 84248",
+      "customer_name": "Spencer-Cook",
+      "customer_address": "2042 Hannah Spring Suite 644, Jenniferberg, VT 72162",
+      "line_items": [
+        {
+          "description": "Seamless full-range benchmark",
+          "quantity": 6,
+          "unit_price": 410.38,
+          "amount": 2462.28
+        },
+        {
+          "description": "Versatile fault-tolerant infrastructure",
+          "quantity": 1,
+          "unit_price": 137.38,
+          "amount": 137.38
+        }
+      ],
+      "subtotal": 2599.66,
+      "tax_amount": 129.98,
+      "total_amount": 2729.64
+    }
+  },
+  {
+    "id": "INV-18213",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Moore, Brown and Watson\n4011 Diaz Radial, South Benjamin, DC 06507\n\nTo: Romero, Foster and Smith\n533 Megan Flat Suite 466, Port James, AZ 39337\n\nInvoice No: INV-18213\nDate: 2026-02-04\n--------------------------------------------------\nItems:\n- 5x Customer-focused reciprocal Graphic Interface @ $441.81 = $2209.05\n- 10x Reduced high-level productivity @ $207.83 = $2078.30\n- 7x Fundamental discrete concept @ $462.15 = $3235.05\n- 10x Proactive multimedia forecast @ $40.84 = $408.40\n--------------------------------------------------\nSubtotal: $7930.80\nTax (10.0%): $793.08\nTOTAL: $8723.88\n",
+    "ground_truth": {
+      "invoice_number": "INV-18213",
+      "date": "2026-02-04",
+      "vendor_name": "Moore, Brown and Watson",
+      "vendor_address": "4011 Diaz Radial, South Benjamin, DC 06507",
+      "customer_name": "Romero, Foster and Smith",
+      "customer_address": "533 Megan Flat Suite 466, Port James, AZ 39337",
+      "line_items": [
+        {
+          "description": "Customer-focused reciprocal Graphic Interface",
+          "quantity": 5,
+          "unit_price": 441.81,
+          "amount": 2209.05
+        },
+        {
+          "description": "Reduced high-level productivity",
+          "quantity": 10,
+          "unit_price": 207.83,
+          "amount": 2078.3
+        },
+        {
+          "description": "Fundamental discrete concept",
+          "quantity": 7,
+          "unit_price": 462.15,
+          "amount": 3235.05
+        },
+        {
+          "description": "Proactive multimedia forecast",
+          "quantity": 10,
+          "unit_price": 40.84,
+          "amount": 408.4
+        }
+      ],
+      "subtotal": 7930.8,
+      "tax_amount": 793.08,
+      "total_amount": 8723.88
+    }
+  },
+  {
+    "id": "INV-27538",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Zuniga-Riddle\n417 Cummings Street Apt. 098, Christopherhaven, PA 91487\n\nTo: King-Clark\n42278 Baker Brook, Tammyfurt, WA 74941\n\nInvoice No: INV-27538\nDate: 2026-04-02\n--------------------------------------------------\nItems:\n- 8x Adaptive upward-trending interface @ $92.26 = $738.08\n--------------------------------------------------\nSubtotal: $738.08\nTax (8.0%): $59.05\nTOTAL: $797.13\n",
+    "ground_truth": {
+      "invoice_number": "INV-27538",
+      "date": "2026-04-02",
+      "vendor_name": "Zuniga-Riddle",
+      "vendor_address": "417 Cummings Street Apt. 098, Christopherhaven, PA 91487",
+      "customer_name": "King-Clark",
+      "customer_address": "42278 Baker Brook, Tammyfurt, WA 74941",
+      "line_items": [
+        {
+          "description": "Adaptive upward-trending interface",
+          "quantity": 8,
+          "unit_price": 92.26,
+          "amount": 738.08
+        }
+      ],
+      "subtotal": 738.08,
+      "tax_amount": 59.05,
+      "total_amount": 797.13
+    }
+  },
+  {
+    "id": "INV-87532",
+    "raw_text": "\nINVOICE\n--------------------------------------------------\nFrom: Tran Group\nUnit 3461 Box 8612, DPO AP 71487\n\nTo: Barrera-Roth\nUSNS Cooper, FPO AE 72715\n\nInvoice No: INV-87532\nDate: 2026-03-11\n--------------------------------------------------\nItems:\n- 4x Synchronized well-modulated analyzer @ $255.91 = $1023.64\n- 7x Enhanced client-driven toolset @ $346.79 = $2427.53\n- 3x Extended analyzing projection @ $251.36 = $754.08\n- 7x Optimized bifurcated customer loyalty @ $284.90 = $1994.30\n--------------------------------------------------\nSubtotal: $6199.55\nTax (8.0%): $495.96\nTOTAL: $6695.51\n",
+    "ground_truth": {
+      "invoice_number": "INV-87532",
+      "date": "2026-03-11",
+      "vendor_name": "Tran Group",
+      "vendor_address": "Unit 3461 Box 8612, DPO AP 71487",
+      "customer_name": "Barrera-Roth",
+      "customer_address": "USNS Cooper, FPO AE 72715",
+      "line_items": [
+        {
+          "description": "Synchronized well-modulated analyzer",
+          "quantity": 4,
+          "unit_price": 255.91,
+          "amount": 1023.64
+        },
+        {
+          "description": "Enhanced client-driven toolset",
+          "quantity": 7,
+          "unit_price": 346.79,
+          "amount": 2427.53
+        },
+        {
+          "description": "Extended analyzing projection",
+          "quantity": 3,
+          "unit_price": 251.36,
+          "amount": 754.08
+        },
+        {
+          "description": "Optimized bifurcated customer loyalty",
+          "quantity": 7,
+          "unit_price": 284.9,
+          "amount": 1994.3
+        }
+      ],
+      "subtotal": 6199.55,
+      "tax_amount": 495.96,
+      "total_amount": 6695.51
+    }
+  }
+]
